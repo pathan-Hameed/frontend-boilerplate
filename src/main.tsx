@@ -1,9 +1,10 @@
-import { createRoot } from 'react-dom/client'
-
+import ReactDOM from 'react-dom/client'
 import '@styles/index.css'
+import React from 'react'
+import App from './App'
 
-createRoot(document.getElementById('root')!).render(
-  <div className="h-screen flex flex-col justify-center items-center">
-    <h1 className="text-gray-900 text-2xl">React Shadcn</h1>
-  </div>,
+ReactDOM.createRoot(document.getElementById('root')!).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
 )
